@@ -23,7 +23,9 @@ def is_valid_sort_code(text):
 
     You should return True if the sort code is valid, and False otherwise
     """
-    pass
+    match = re.search(r'^\d{2}-\d{2}-\d{2}$', text)
+    return match is not None
+
 
 
 @run_test

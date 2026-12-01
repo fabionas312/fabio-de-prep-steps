@@ -15,6 +15,8 @@ from test_api.checks import run_test, skip_test, format_err_msg
 
 
 def has_exactly_2_consecutive_ls(text):
+    match = re.search(r'^[^l]*ll[^l]*$', text)
+    return match is not None
     """
     This function should take a string as an argument
 
@@ -26,7 +28,7 @@ def has_exactly_2_consecutive_ls(text):
 
     You should return True if this is the case, and False otherwise
     """
-    pass
+
 
 
 @run_test

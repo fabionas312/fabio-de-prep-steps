@@ -26,14 +26,15 @@ Please refactor `create_greeting_strings` to use a **list comprehension**.
 
 """
 
+# def create_greeting_strings(names):
+#     greeting = []
+
+#     for name in names:
+#         greeting.append(f"Hello {name}!")
+
+#     return greeting
 def create_greeting_strings(names):
-    greeting = []
-
-    for name in names:
-        greeting.append(f"Hello {name}!")
-
-    return greeting
-
+    return [f"Hello {name}!" for name in names]
 
 @run_test
 def test_create_greeting_strings_return_empty_list():
@@ -81,8 +82,7 @@ There is no existing code for you to refactor, instead you should solve `increme
 """
 
 def increment_even_numbers(number_list):
-    pass
-
+    return [num + 1 if num % 2 == 0 else num for num in number_list]
 
 @skip_test
 def test_increment_even_numbers_return_empty_list():
@@ -122,7 +122,7 @@ The function should accept a dictionary. In this dictionary, each key is a staff
 
 ```py
 switch_name_and_id({"Alex": "a7d29w"}) # {"a7d29w": "Alex"}
-switch_name_and_id({"Kyle": "a7d29w", "Danika": "z2r51e", "Liam": "p3f44m"}) 
+switch_name_and_id({"Kyle": "a7d29w", "Danika": "z2r51e", "Liam": "p3f44m"})
 
 # {"a7d29w": "Kyle", "z2r51e": "Danika", "p3f44m": "Liam"}
 ```
@@ -133,14 +133,16 @@ Please refactor `switch_name_and_id` to use a **dictionary comprehension**.
 
 """
 
+# def switch_name_and_id(data):
+#     switched_data = {}
+
+#     for record in data.items():
+#         switched_data[record[1]] = record[0]
+
+#     return switched_data
+
 def switch_name_and_id(data):
-    switched_data = {}
-
-    for record in data.items():
-        switched_data[record[1]] = record[0]
-
-    return switched_data
-
+    return {staff_id: name for name, staff_id in data.items()}
 
 @skip_test
 def test_switch_name_and_id_passed_empty_dict_returns_empty_dict_():
@@ -226,8 +228,8 @@ find_average_games([["Baldur's Gate 3", 0]]) # {}
 find_average_games([["Old School Runescape", 100]]) # {}
 find_average_games([["Minecraft", 67]]) # {"Minecraft": 67}
 find_average_games(
-  [["Deep Rock Galactic", 24], ["Farming Simulator 22", 11], 
-  ["Old School Runescape", 100], ["The Sims 2", 50], ["World of Warcraft", 33]]) 
+  [["Deep Rock Galactic", 24], ["Farming Simulator 22", 11],
+  ["Old School Runescape", 100], ["The Sims 2", 50], ["World of Warcraft", 33]])
 # {"The Sims 2": 50, "World of Warcraft": 33}
 ```
 
@@ -345,7 +347,7 @@ get_unique_departments(
     ]
 )
 
-# This should return a collection containing the strings: 
+# This should return a collection containing the strings:
 # "HR", "IT Support", "Marketing", "Technology"
 ```
 

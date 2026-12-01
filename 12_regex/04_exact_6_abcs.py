@@ -13,11 +13,11 @@ from test_api.checks import run_test, skip_test, format_err_msg
 
 
 def exact_6_abcs():
-    # Your pattern should match a string consisting of exactly 6 characters. 
+    # Your pattern should match a string consisting of exactly 6 characters.
     # These characters may only consist of 'a', 'b' or 'c' in any order.
     # You should look up regex anchors for this exercise.
-    
-    YOUR_REGEX_HERE = 'x'
+
+    YOUR_REGEX_HERE = '^[abc]{6}$'
     # replace 'x' with an appropriate regular expression pattern
     return re.compile(YOUR_REGEX_HERE)
 

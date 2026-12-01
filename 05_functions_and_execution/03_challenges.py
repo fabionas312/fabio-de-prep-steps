@@ -101,11 +101,11 @@ def test_read_traffic_light():
 # Challenge 3
 # This function should take any number of arguments and return the number of
 #  arguments passed into the function
-def how_many_arguments():
-    pass
+def how_many_arguments(*args):
+    return len(args)
 
 
-@skip_test
+@run_test
 def test_how_many_arguments():
     assert how_many_arguments("a", "b", "c") == 3, format_err_msg(
         3, how_many_arguments("a", "b", "c")
@@ -134,11 +134,13 @@ def test_how_many_arguments():
 
 # You should 'add the provided coin to the machine by altering the associated
 #  key and returning the updated coin machine
-def update_coin_machine():
-    pass
+
+def upadate_coin_machine(machine, coin):
+    machine[coin] += 1
+    return machine
 
 
-@skip_test
+@run_test
 def test_update_coin_machine():
     assert update_coin_machine({"1p": 0, "2p": 0, "5p": 0, "10p": 0}, "1p") == {
         "1p": 1,
@@ -203,11 +205,21 @@ def test_update_coin_machine():
 # If the direction is "right" it should move 1 unit right
 #   (+1 in the x direction)
 # If the direction is "left" it should move 1 unit left (-1 in the x direction)
-def update_position():
-    pass
+
+def update_position(coords, direction):
+    x,y = coords
+    if direction == "up":
+        y+=1
+    elif direction == "down":
+        y -= 1
+    elif direction == "right":
+        x+= 1
+    elif direction == "left":
+        x -= 1
+    return [x, y]
 
 
-@skip_test
+@run_test
 def test_update_position():
     assert update_position([10, 10], "up") == [10, 11], format_err_msg(
         [10, 11], update_position([10, 10], "up")

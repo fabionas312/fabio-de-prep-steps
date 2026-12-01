@@ -15,6 +15,8 @@ from test_api.checks import run_test, skip_test, format_err_msg
 
 
 def match_unique_digits(text):
+    match = re.search(r'(\d).*\1', text)
+    return match is None
     """
     Write a function using regex that will return True when the given number
     is composed of unique digits.
@@ -26,7 +28,7 @@ def match_unique_digits(text):
     - 493710 True
     - 00 False
     """
-    pass
+
 
 
 @run_test

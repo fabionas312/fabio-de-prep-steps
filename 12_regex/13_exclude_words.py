@@ -15,6 +15,9 @@ from test_api.checks import run_test, skip_test, format_err_msg
 
 
 def exclude_words(text):
+    return re.sub(r'\b(north|coders)\b ?', '', text, flags=re.IGNORECASE)
+
+
     """
     Write a function using regex which returns a string with everything except
     the words 'north' and 'coders'.
@@ -30,7 +33,6 @@ def exclude_words(text):
     - "I study at Northcoders." should be "I study at Northcoders."
     - "IBM hired a lot of coders." should be "IBM hired a lot of ."
     """
-    pass
 
 
 @run_test

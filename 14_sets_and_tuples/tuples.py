@@ -13,7 +13,7 @@ def create_tuple(arg_1, arg_2):
     This function takes two arguments and should return a tuple
         containing the arguments
     """
-    pass
+    return (arg_1, arg_2)
 
 
 @run_test
@@ -34,7 +34,7 @@ def tuple_to_list(my_tuple):
     """
     This function should convert the given tuple to a list
     """
-    pass
+    return list(my_tuple)
 
 
 @skip_test
@@ -55,7 +55,7 @@ def count_threes(my_tuple):
     This function should return the number of times the string "three" appears
         in the given tuple
     """
-    pass
+    return my_tuple.count("three")
 
 
 @skip_test
@@ -76,7 +76,7 @@ def get_index_of_five(my_tuple):
     """
     This function takes a tuple and should return the index of the number 5
     """
-    pass
+    return my_tuple.index(5)
 
 
 @skip_test
@@ -95,7 +95,7 @@ def get_second_to_last_element(my_tuple):
     """
     This function takes a tuple and should return the 2nd to last element
     """
-    pass
+    return my_tuple[-2]
 
 
 @skip_test
@@ -119,7 +119,7 @@ def get_last_three_elements(my_tuple):
     """
     This function should return the final 3 elements of the given tuple
     """
-    pass
+    return my_tuple[-3:]
 
 
 @skip_test

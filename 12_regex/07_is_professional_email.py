@@ -23,7 +23,8 @@ def is_professional_email(text):
 
     You should return True if the email is professional, and False otherwise
     """
-    pass
+    match = re.search(r'[xX]$', text)
+    return match is None
 
 
 @run_test

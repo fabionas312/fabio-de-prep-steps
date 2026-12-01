@@ -15,6 +15,8 @@ from test_api.checks import run_test, skip_test, format_err_msg
 
 
 def spot_the_contraction(text):
+    match = re.search(r"\b(I'm|I've|don't)\b", text, re.IGNORECASE)
+    return match is not None
     """
     Write a function using regex to return True if a sentence contains any of
     these contractions: "I'm", "I've" or "don't". (case insensitive)

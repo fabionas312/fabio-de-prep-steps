@@ -1,15 +1,15 @@
 '''Its important that you dont move any lines in this file. Follow the commented instructions below to clarify your understanding of scope in Python :) '''
 
-# 1.a. Uncomment line 8. What will the function print? 
+# 1.a. Uncomment line 8. What will the function print?
 def favorite_drink():
     drink = "Tea"
     print(drink)
 
 # favorite_drink()
 
-# 1.b. Uncomment line 12. What happens if we try to print the drink variable outside the function? Re-comment out when done. 
+# 1.b. Uncomment line 12. What happens if we try to print the drink variable outside the function? Re-comment out when done.
 
-# print(drink)  
+# print(drink)
 
 # 2.a. Uncomment line 20. Predict what the shout_manager function will print?
 name = "Jurgen Klopp"
@@ -41,10 +41,10 @@ fast_food = "McDonald's"
 
 def outer_function():
     fast_food = "Burger King"
-    
+
     def inner_function():
         print(fast_food)
-    
+
     inner_function()
 
 # outer_function()
@@ -73,7 +73,7 @@ for i in range(5):
 # 6.b. How do comprehensions differ from the for loop above? Uncomment lines 76 and 77. What will be output by the print statements?
 numbers = [j for j in range(5)]
 
-# print(numbers, "<< NUMBERS")
+print(numbers, "<< NUMBERS")
 # print(j)
 
 # NICE JOB! You are done with this exercise. Great work! :)

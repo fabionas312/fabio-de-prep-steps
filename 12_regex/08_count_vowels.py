@@ -13,13 +13,13 @@ from test_api.checks import run_test, skip_test, format_err_msg
 # For the function, delete the `pass` keyword and write code that makes the
 #  tests pass
 
-
 def count_vowels(text):
+    vowels = re.findall(r'[aeiouAEIOU]', text)
+    return len(vowels)
     """
     This function should take a string as an argument, and return a count
     representing the number of vowels it contains
     """
-    pass
 
 
 @run_test

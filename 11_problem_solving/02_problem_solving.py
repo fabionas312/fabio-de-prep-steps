@@ -19,10 +19,17 @@ valid_triangles([[5, 10, 25]]) returns 0
 valid_triangles([[5, 4, 5]]) returns 1
 
 """
-
+# count = 0
+# for each triangle:
+#  take the 3 sides a,b,c
+# if a+b >c AND a+c >b AND b+c > a
 
 def valid_triangles(triangles):
-    pass
+    count = 0
+    for a, b, c in triangles:
+        if a + b > c and a + c > b and b +c > a:
+            count += 1
+    return count
 
 
 @run_test
@@ -72,7 +79,9 @@ So if you could do that you'd really be saving them a lot of work. Thanks.
 
 
 def counter_spy(people):
-    pass
+    not_spies = []
+    for name in people:
+        lower = name.lower
 
 
 @run_test
